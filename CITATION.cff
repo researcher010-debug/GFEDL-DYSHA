@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "GFEDL-DysHA: Attention-Guided Gated Feature Learning for Multiclass Handwriting Image Classification"
+type: software
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+# repository-code: "https://github.com/<user>/gfedl_dysha"   # add once the code is public
+
+authors:
+  - given-names: "Bandar A."
+    family-names: "Alrami Alghamdi"
+    affiliation: "Faculty of Computer Studies, Arab Open University, Riyadh, Saudi Arabia"
+  - given-names: "Abdullah Saad"
+    family-names: "AL-Malaise"
+    affiliation: "Faculty of Computer Studies, Arab Open University, Riyadh, Saudi Arabia"
+  - given-names: "Huda"
+    family-names: "Alsobhi"
+    affiliation: "Information Technology Department, Faculty of Computers and Information Technology, Taif University, Taif, Saudi Arabia"
+  - given-names: "Rayed"
+    family-names: "Alakhtar"
+    affiliation: "Information Technology Department, Faculty of Computing and Information Technology, King Abdulaziz University, Jeddah, Saudi Arabia"
+  - given-names: "Abeer"
+    family-names: "Almakky"
+    affiliation: "Information Technology Department, Faculty of Computing and Information Technology, King Abdulaziz University, Jeddah, Saudi Arabia"
+  - given-names: "Mahmoud"
+    family-names: "Ragab"
+    email: "mragab@kau.edu.sa"
+    affiliation: "Information Technology Department, Faculty of Computing and Information Technology, King Abdulaziz University, Jeddah, Saudi Arabia"
+
+keywords:
+  - handwriting analysis
+  - deep learning
+  - EfficientNet-B0
+  - gated feature enhancement
+  - attention pooling
+  - computer vision
+
+preferred-citation:
+  type: article
+  title: "Attention-Guided Gated Feature Learning for Multiclass Handwriting Image Classification"
+  year: 2026
+  # journal: "<journal name>"   # fill in after acceptance
+  # doi: "<10.xxxx/xxxxx>"      # fill in after publication
+  authors:
+    - given-names: "Bandar A."
+      family-names: "Alrami Alghamdi"
+    - given-names: "Abdullah Saad"
+      family-names: "AL-Malaise"
+    - given-names: "Huda"
+      family-names: "Alsobhi"
+    - given-names: "Rayed"
+      family-names: "Alakhtar"
+    - given-names: "Abeer"
+      family-names: "Almakky"
+    - given-names: "Mahmoud"
+      family-names: "Ragab"
+
+references:
+  - type: data
+    title: "Dyslexia Handwriting Dataset"
+    authors:
+      - name: "drizasazanitaisa (Kaggle)"
+    url: "https://www.kaggle.com/datasets/drizasazanitaisa/dyslexia-handwriting-dataset"
