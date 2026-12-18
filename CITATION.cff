@@ -5,7 +5,7 @@ type: software
 version: 1.0.0
 date-released: 2026-12-18
 license: MIT
-# repository-code: "https://github.com/<user>/gfedl_dysha"   # add once the code is public
+ repository-code: "https://github.com/researcher010-debug/GFEDL-DYSHA.git"
 
 authors:
   - given-names: "Bandar A."
@@ -40,8 +40,7 @@ preferred-citation:
   type: article
   title: "Attention-Guided Gated Feature Learning for Multiclass Handwriting Image Classification"
   year: 2026
-  # journal: "<journal name>"   # fill in after acceptance
-  # doi: "<10.xxxx/xxxxx>"      # fill in after publication
+
   authors:
     - given-names: "Bandar A."
       family-names: "Alrami Alghamdi"
